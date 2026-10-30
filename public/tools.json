@@ -154,6 +154,13 @@
     "category": "Automotive tools"
   },
   {
+    "ID": "235",
+    "name": "Jack Stands, Unibody (Caterpillar 9040049)",
+    "photo file": "/assets/tools/235.jpeg",
+    "link": "https://wiki.protospace.ca/Jack_Stands,_Unibody_(Caterpillar_9040049)_ID:235",
+    "category": "Automotive tools"
+  },
+  {
     "ID": "15",
     "name": "Decade box, capacitance (Servomex Controls Decade Capacitor Type B)",
     "photo file": "/assets/tools/15.jpg",
@@ -644,6 +651,20 @@
     "category": "Woodworking and plasticworking tools"
   },
   {
+    "ID": "231",
+    "name": "Large Format Printer - 60\" (HP Designjet Z6800)",
+    "photo file": "/assets/tools/231.jpeg",
+    "link": "https://wiki.protospace.ca/Large_Format_Printer_-_60%22_(HP_Designjet_Z6800)_ID:231",
+    "category": "Textile, Leather, Vinyl, and Media tools"
+  },
+  {
+    "ID": "233",
+    "name": "Wireless Ultrasonic Cutter (Hozo NeoBlade)",
+    "photo file": "/assets/tools/233.png",
+    "link": "https://wiki.protospace.ca/Wireless_Ultrasonic_Cutter_(Hozo_NeoBlade)_ID:233",
+    "category": "Textile, Leather, Vinyl, and Media tools"
+  },
+  {
     "ID": "120",
     "name": "Sewing machine, domestic (Singer 1802)",
     "photo file": "/assets/tools/120.jpg",
@@ -725,13 +746,6 @@
     "name": "Heat press, auto release (Insta Graphic Systems 158)",
     "photo file": "/assets/tools/155.jpg",
     "link": "https://wiki.protospace.ca/Heat_press,_auto_release_(Insta_Graphic_Systems_158)_ID:155",
-    "category": "Textile, Leather, Vinyl, and Media tools"
-  },
-  {
-    "ID": "166",
-    "name": "Printer, 44\" Large Format (HP DesignJet T1200),",
-    "photo file": "/assets/tools/166.jpg",
-    "link": "https://wiki.protospace.ca/Printer,_44%22_Large_Format_(HP_DesignJet_T1200),_ID:166",
     "category": "Textile, Leather, Vinyl, and Media tools"
   },
   {
@@ -938,13 +952,6 @@
     "category": "Miscellaneous tools"
   },
   {
-    "ID": "166",
-    "name": "Printer, 44\" Large Format (HP DesignJet T1200),",
-    "photo file": "/assets/tools/166.jpg",
-    "link": "https://wiki.protospace.ca/Printer,_44%22_Large_Format_(HP_DesignJet_T1200),_ID:166",
-    "category": "Miscellaneous tools"
-  },
-  {
     "ID": "169",
     "name": "ADS-B Base Station, FlightAware,",
     "photo file": "/assets/tools/169.png",
@@ -1040,6 +1047,20 @@
     "name": "Electric Paint Remover (Black & Decker No. 5790-04)",
     "photo file": "/assets/tools/228.jpeg",
     "link": "https://wiki.protospace.ca/Electric_Paint_Remover_(Black_%26_Decker_No._5790-04)_ID:228",
+    "category": "Miscellaneous tools"
+  },
+  {
+    "ID": "232",
+    "name": "Shushee Machine (Ugolini - MT2 UL)",
+    "photo file": "/assets/tools/232.jpeg",
+    "link": "https://wiki.protospace.ca/Shushee_Machine_(Ugolini_-_MT2_UL)_ID:232",
+    "category": "Miscellaneous tools"
+  },
+  {
+    "ID": "234",
+    "name": "Meshtastic Library (Unknown make/model)",
+    "photo file": "/assets/tools/234.jpeg",
+    "link": "https://wiki.protospace.ca/Meshtastic_Library_(Unknown_make/model)_ID:234",
     "category": "Miscellaneous tools"
   }
 ]
