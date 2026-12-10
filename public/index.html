@@ -68,14 +68,27 @@
 		<div class="nav-wrap">
 			<a class="brand" href="/"><img width="360" height="70" src="assets/logo.png" alt="Protospace" /></a>
 			<nav class="nav">
-				<a href="/the-space/">Spaces</a>
-				<a href="/tools/">Tools</a>
-				<a href="/join-us/">Membership</a>
-				<a href="/contact/">Contact</a>
+				<a href="the-space/index.html">Spaces</a>
+				<a href="tools/index.html">Tools</a>
+				<a href="join-us/index.html">Membership</a>
+				<a href="contact/index.html">Contact</a>
 				<a href="https://my.protospace.ca" class="external">Portal</a>
 				<a href="https://forum.protospace.ca" class="external">Forum</a>
 				<a href="https://wiki.protospace.ca" class="external">Wiki</a>
 			</nav>
+			<!-- pulled from https://www.freecodecamp.org/news/how-to-build-a-dark-mode-toggle-without-javascript/ -->
+			<div class="theme-toggle">
+				<input type="radio" id="mode_dark" name="mode" value="dark" style="display: none">
+				<label for="mode_dark" aria-label="Switch to dark mode">
+					🌙
+				</label>
+				<!-- <text> to keep it in-line -->
+				<text style="font-size: 1.2em; color: white">/</text>
+				<input type="radio" id="mode_light" name="mode" value="light" style="display: none; color: white">
+				<label for="mode_light" aria-label="Switch to light mode" style="font-size: 1.2em">
+					☀
+				</label>
+			</div>
 		</div>
 	</header>
 	<div class="content">
@@ -83,9 +96,11 @@
 			<main>
 				<div class="entry">
 					<div class="entry home-intro">
-						<h1>Welcome to Protospace</h1>
-						<p class="hr-line"></p>
+						<section>
+							<h1>WELCOME TO <text><strong>PROTO</strong>SPACE</text></h1>
+						</section>
 						<h2>We make space so you can make things</h2>
+
 						<p>Protospace is Calgary's non-profit makerspace. We offer classes on equipment you are unfamiliar with, and all skill levels are welcome. Membership is $55/month for 24/7 access.</p>
 						<!-- TODO relocate to sidebar as standalone option -->
 						<div class="home-gallery">
@@ -107,9 +122,10 @@
 							</picture>
 						</div>
 						<p>
-							We are a quirky, fun community where artists, makers and geeks come together to share our
-							knowledge, equipment and ideas. We have no owners, shareholders, employees, or staff.
-							Everything we do is driven by our members volunteering.
+							We are a community of artists, geeks and ordinary people who love to make things.
+							We come together to share our knowledge, equipment and ideas. Protospace is a collective:
+							we have no owners, shareholders, employees, or staff. Everything that makes Protospace what
+							it is and what it continues to be was created and is driven by our own members.
 						</p>
 						<p>
 							We are more than just our machines. We are a place to meet new friends, to hang out, to
@@ -117,14 +133,15 @@
 							everyone from beginners to experts and everything in between.
 						</p>
 						<div class="center-button">
-							<button class="join-button"><a href="/join-us/" class="join-button">Become a member</a></button>
+							<a href="/join-us/index.html" class="join-button"><span>Become a Member</span></a>
+							<a href="/the-space/index.html" class="spaces-button"><span>Explore our Spaces</span></a>
 						</div>
 					</div>
 				</div>
 				<br/>
 				<aside class="sidebar">
 				<section>
-					<h2 style="text-align: left;">2026 Schedule:</h2>
+					<h2 class="lochours">LOCATION AND HOURS</h2>
 					<p class="green">
 						Open House every Tuesday from 7-9 pm (even holidays). Just drop in for a tour!
 					</p>
@@ -153,7 +170,7 @@
 				<div><a href="https://github.com/Protospace" class="external">GitHub</a></div>
 				<div><a href="https://www.facebook.com/CalgaryProtospace/" class="external">Facebook</a></div>
 			</div>
-			<p>© PROTOSPACE 2026 · <a href="https://github.com/Protospace/main-website" class="external">Source Code</a></p>
+			<p>© PROTOSPACE 2027 · <a href="https://github.com/Protospace/main-website" class="external">Source Code</a></p>
 		</div>
 	</footer>
 </body>
