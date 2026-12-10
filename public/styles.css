@@ -526,12 +526,12 @@ html:has(#mode_light:checked) main > div > div > section > h1 {
 	color: var(--orange-accent);
 }
 
-html:has(#mode_light:checked) body > header > div > div{
-	color: white;
-}
-
 html:has(#mode_light:checked) a.external{
 	color: var(--light-ink);
+}
+
+html:has(#mode_light:checked) body > header > div > div {
+	color: white;
 }
 
 html:has(#mode_light:checked) .spaces-button{
