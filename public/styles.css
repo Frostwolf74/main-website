@@ -534,4 +534,9 @@ html:has(#mode_light:checked) a.external{
 	color: var(--light-ink);
 }
 
+html:has(#mode_light:checked) .spaces-button{
+	background-color: var(--light-paper);
+	color: var(--light-ink);
+}
+
 
