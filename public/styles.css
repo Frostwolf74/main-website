@@ -4,10 +4,14 @@
        url('data:application/octet-stream;base64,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WVggPFkusTABFCstsEMssDorIyAuRrACJUawF0NYUBtSWVggPFkusTABFCstsEQssDsriiAgPLAGI0KKOCMgLkawAiVGsBdDWFAbUllYIDxZLrEwARQrsAZDLrAwKy2wRSywABawBCWwBCYgICBGI0dhsAwjQi5HI0cjYbALQysjIDwgLiM4sTABFCstsEYssQoEJUKwABawBCWwBCUgLkcjRyNhILAGI0KxDABCsAtDKyCwYFBYILBAUVizBCAFIBuzBCYFGllCQiMgR7AGQ7ACYiCwAFBYsEBgWWawAWNgILABKyCKimEgsARDYGQjsAVDYWRQWLAEQ2EbsAVDYFmwAyWwAmIgsABQWLBAYFlmsAFjYbACJUZhOCMgPCM4GyEgIEYjR7ABKyNhOCFZsTABFCstsEcssQA6Ky6xMAEUKy2wSCyxADsrISMgIDywBiNCIzixMAEUK7AGQy6wMCstsEkssAAVIEewACNCsgABARUUEy6wNiotsEossAAVIEewACNCsgABARUUEy6wNiotsEsssQABFBOwNyotsEwssDkqLbBNLLAAFkUjIC4gRoojYTixMAEUKy2wTiywCiNCsE0rLbBPLLIAAEYrLbBQLLIAAUYrLbBRLLIBAEYrLbBSLLIBAUYrLbBTLLIAAEcrLbBULLIAAUcrLbBVLLIBAEcrLbBWLLIBAUcrLbBXLLMAAABDKy2wWCyzAAEAQystsFksswEAAEMrLbBaLLMBAQBDKy2wWyyzAAABQystsFwsswABAUMrLbBdLLMBAAFDKy2wXiyzAQEBQystsF8ssgAARSstsGAssgABRSstsGEssgEARSstsGIssgEBRSstsGMssgAASCstsGQssgABSCstsGUssgEASCstsGYssgEBSCstsGcsswAAAEQrLbBoLLMAAQBEKy2waSyzAQAARCstsGosswEBAEQrLbBrLLMAAAFEKy2wbCyzAAEBRCstsG0sswEAAUQrLbBuLLMBAQFEKy2wbyyxADwrLrEwARQrLbBwLLEAPCuwQCstsHEssQA8K7BBKy2wciywABaxADwrsEIrLbBzLLEBPCuwQCstsHQssQE8K7BBKy2wdSywABaxATwrsEIrLbB2LLEAPSsusTABFCstsHcssQA9K7BAKy2weCyxAD0rsEErLbB5LLEAPSuwQistsHossQE9K7BAKy2weyyxAT0rsEErLbB8LLEBPSuwQistsH0ssQA+Ky6xMAEUKy2wfiyxAD4rsEArLbB/LLEAPiuwQSstsIAssQA+K7BCKy2wgSyxAT4rsEArLbCCLLEBPiuwQSstsIMssQE+K7BCKy2whCyxAD8rLrEwARQrLbCFLLEAPyuwQCstsIYssQA/K7BBKy2whyyxAD8rsEIrLbCILLEBPyuwQCstsIkssQE/K7BBKy2wiiyxAT8rsEIrLbCLLLILAANFUFiwBhuyBAIDRVgjIRshWVlCK7AIZbADJFB4sQUBFUVYMFktAEu4AMhSWLEBAY5ZsAG5CAAIAGNwsQAHQrEAACqxAAdCsQAKKrEAB0KxAAoqsQAHQrkAAAALKrEAB0K5AAAACyq5AAMAAESxJAGIUViwQIhYuQADAGREsSgBiFFYuAgAiFi5AAMAAERZG7EnAYhRWLoIgAABBECIY1RYuQADAABEWVlZWVmxAA4quAH/hbAEjbECAESzBWQGAERE') format('truetype');
 }
 :root {
-	--black: #000000;
-	--ink: #FFFFFF;
-	--paper: #1a1a1a;
+	--dark-ink: #FFFFFF;
+	--light-ink: #000000;
+	--dark-paper: #1a1a1a;
+	--light-paper: #FFFFFF;
 	--font: "protofont",Lato,"Helvetica Neue",Arial,Helvetica,sans-serif;
+	--orange-accent: #F47B20;
+	--sunshine-accent: #FFD166;
+	--blue-accent: #287ABD;
 }
 * {
 	box-sizing: border-box;
@@ -15,8 +19,8 @@
 body {
 	margin: 0;
 	min-width: 320px;
-	background: var(--paper);
-	color: var(--ink);
+	background: var(--dark-paper);
+	color: var(--dark-ink);
 	font:
 		16px/1.5 Lato,
 		Arial,
@@ -24,7 +28,7 @@ body {
 }
 
 a {
-	color: var(--ink);
+	color: var(--light-ink);
 	text-decoration-line: underline;
 	text-decoration-thickness: 0.08em;
 	text-underline-offset: 0.15em;
@@ -38,9 +42,10 @@ a.external {
 	background-repeat: no-repeat;
 	background-size: 12px 12px;
 	padding-right: 15px;
+	color: var(--dark-ink)
 }
 header {
-	background: var(--black);
+	background: var(--blue-accent);
 	border-bottom: 1px solid #a0a0a0;
 	box-shadow: 0 2px 10px #0003;
 }
@@ -115,31 +120,66 @@ footer p a.external::after {
 }
 
 main h1 {
-	font:400 52px/1.1 var(--font);
-	margin: 0 0 24px;
+	font:400 38px/1.1 var(--font);
+	margin: 24px 0 24px;
 	text-align: center;
+	color: var(--sunshine-accent);
+}
+
+main > div > div > section{
+	border-bottom: 3px solid var(--blue-accent);
 }
 
 main h2 {
 	text-align: center;
 }
 
-.hr-line {
-	border-bottom: 1px solid white;
-}
-
 .center-button {
 	text-align: center;
+	margin: 24px;
+	padding-top: 24px;
+}
+
+.join-button, .spaces-button {
+	text-decoration-line: none;
+	padding: 15px;
+	border: 3px solid var(--orange-accent);
+	border-radius: 2em;
+	font: 20px var(--font)
 }
 
 .join-button {
-	text-decoration-line: none;
-	padding: 15px;
 	color: black;
-	background-color: #50f050;
-	border: none;
+	background-color: #F47B20;
+}
+
+.spaces-button {
+	color: var(--dark-ink);
+	background-color: var(--dark-paper);
+}
+
+/* SUGGESTION: boxes? */
+/*main > div > div {*/
+/*	border: 1px solid white;*/
+/*	border-radius: 2em;*/
+/*	padding: 10px;*/
+/*}*/
+
+.sidebar {
+	border: 3px solid var(--blue-accent);
 	border-radius: 1em;
-	font: 20px var(--font)
+	padding: 25px;
+	text-align: center;
+}
+
+.entry-header {
+	font-size: 80px;
+	margin: 0;
+	padding: 0;
+}
+
+.entry-subheader {
+	font-size: 50px;
 }
 
 .entry p {
@@ -156,19 +196,15 @@ main h2 {
 	font-family: var(--font);
 	font-weight: 300;
 	line-height: 1.2;
-	margin: 28px 0 12px;
+	margin: 24px 0px 12px;
 }
 .entry h2 {
-	font-size: 32px;
+	font-size: 28px;
 }
 .entry h3 {
-	font-size: 26px;
+	font-size: 22px;
 }
-.entry hr {
-	border: 0;
-	border-top: 1px solid #0002;
-	margin: 30px 0;
-}
+
 .entry figure {
 	margin: 24px 0;
 }
@@ -193,13 +229,15 @@ main h2 {
 .sidebar {
 	margin-top: 0;
 }
-.sidebar section {
-	margin: 0 0 58px;
-}
 .sidebar .green {
-	color: green;
+	color: var(--orange-accent);
 	font-weight: 700;
 }
+
+.lochours {
+	color: var(--sunshine-accent)
+}
+
 .map {
 	width: 100%;
 	height: 300px;
@@ -207,10 +245,6 @@ main h2 {
 }
 .home-intro {
 	margin-top: 0;
-}
-.home-intro h1 {
-	/* Keep the serif fallback smaller while Grand Hotel loads. */
-	font-size-adjust: 0.4;
 }
 .home-gallery {
 	display: flex;
@@ -232,7 +266,7 @@ main h2 {
 	margin: auto;
 }
 footer {
-	background: var(--black);
+	background: var(--blue-accent);
 	color: #fff;
 	padding: 50px 0 18px;
 }
@@ -291,9 +325,6 @@ footer p {
 	}
 	.sidebar {
 		margin-top: 55px;
-	}
-	main h1 {
-		font-size: 44px;
 	}
 	.footer-inner {
 		padding: 0 12px;
@@ -432,7 +463,7 @@ footer p {
 	gap: 16px;
 	margin-top: 0px;
 	padding: 48px 0 10px;
-	background: var(--paper);
+	background: var(--dark-paper);
 	scroll-margin-top: -36px;
 }
 .category-back {
@@ -451,7 +482,7 @@ footer p {
 	padding: 0 0 10px;
 	background: none;
 	border: 1px solid #0002;
-	color: var(--ink);
+	color: var(--dark-ink);
 	text-decoration: none;
 }
 .tool-card.external::after {
@@ -466,8 +497,41 @@ footer p {
 .tool-card span {
 	padding: 0 10px;
 }
+
+.spaces-button span {
+	text-decoration: none;
+}
+
 @media (max-width: 820px) {
 	.tools-grid {
 		grid-template-columns: repeat(2, minmax(0, 1fr));
 	}
 }
+
+html:has(#mode_dark:checked) body{
+	color: var(--dark-ink);
+	background: var(--dark-paper);
+}
+
+html:has(#mode_light:checked) body {
+	color: var(--light-ink);
+	background: var(--light-paper);
+}
+
+html:has(#mode_light:checked) .lochours {
+	color: var(--orange-accent);
+}
+
+html:has(#mode_light:checked) main > div > div > section > h1 {
+	color: var(--orange-accent);
+}
+
+html:has(#mode_light:checked) body > header > div > div{
+	color: white;
+}
+
+html:has(#mode_light:checked) a.external{
+	color: var(--light-ink);
+}
+
+
