@@ -5,10 +5,10 @@
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width,initial-scale=1" />
 	<link rel="icon" href="assets/favicon.png" type="image/png" />
-	<meta name="description" content="Protospace is Calgary’s non-profit makerspace with community workshops, tools, classes, and 24/7 membership access for makers of all skill levels." />
+	<meta name="description" content="Protospace is Calgary's non-profit makerspace with community workshops, tools, classes, and 24/7 membership access for makers of all skill levels." />
 	<link rel="canonical" href="https://protospace.ca/" />
 	<meta property="og:title" content="Protospace" />
-	<meta property="og:description" content="Protospace is Calgary’s non-profit makerspace with community workshops, tools, classes, and 24/7 membership access for makers of all skill levels." />
+	<meta property="og:description" content="Protospace is Calgary's non-profit makerspace with community workshops, tools, classes, and 24/7 membership access for makers of all skill levels." />
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content="https://protospace.ca/" />
 	<meta property="og:image" content="https://protospace.ca/assets/FrontProto-1024x455.jpg" />
@@ -72,10 +72,23 @@
 				<a href="/tools/">Tools</a>
 				<a href="/join-us/">Membership</a>
 				<a href="/contact/">Contact</a>
-				<a href="https://my.protospace.ca" class="external">Portal</a>
-				<a href="https://forum.protospace.ca" class="external">Forum</a>
-				<a href="https://wiki.protospace.ca" class="external">Wiki</a>
+				<a href="https://my.protospace.ca" class="external" style="color: white;">Portal</a>
+				<a href="https://forum.protospace.ca" class="external" style="color: white;">Forum</a>
+				<a href="https://wiki.protospace.ca" class="external" style="color: white;">Wiki</a>
 			</nav>
+			<!-- taken from https://www.freecodecamp.org/news/how-to-build-a-dark-mode-toggle-without-javascript/ -->
+			<div class="theme-toggle">
+				<input type="radio" id="mode_dark" name="mode" value="dark" style="display: none">
+				<label for="mode_dark" aria-label="Switch to dark mode">
+				🌙
+				</label>
+				<!-- <text> to keep it in-line -->
+				<text style="color:white;">/<text>
+				<input type="radio" id="mode_light" name="mode" value="light" style="display: none">
+				<label for="mode_light" aria-label="Switch to light mode">
+				☀️
+				</label>
+			</div>
 		</div>
 	</header>
 	<div class="content">
@@ -107,9 +120,10 @@
 							</picture>
 						</div>
 						<p>
-							We are a quirky, fun community where artists, makers and geeks come together to share our
-							knowledge, equipment and ideas. We have no owners, shareholders, employees, or staff.
-							Everything we do is driven by our members volunteering.
+							We are a community of artists, geeks and ordinary people who love to make things.
+							We come together to share our knowledge, equipment and ideas. Protospace is a collective:
+							we have no owners, shareholders, employees, or staff. Everything that makes Protospace what
+							it is and what it continues to be was created and is driven by our own members.
 						</p>
 						<p>
 							We are more than just our machines. We are a place to meet new friends, to hang out, to
@@ -117,20 +131,20 @@
 							everyone from beginners to experts and everything in between.
 						</p>
 						<div class="center-button">
-							<button class="join-button"><a href="/join-us/" class="join-button">Become a member</a></button>
+							<a href="/join-us/" class="join-button"><span>Become a member</span></a>
 						</div>
 					</div>
 				</div>
 				<br/>
 				<aside class="sidebar">
 				<section>
-					<h2 style="text-align: left;">2026 Schedule:</h2>
-					<p class="green">
-						Open House every Tuesday from 7-9 pm (even holidays). Just drop in for a tour!
-					</p>
-					<p>
-						<a href="https://youtu.be/B9w5G6Rn99A" class="external">Watch the really really old Protospace mini tour video</a>
-					</p>
+					<h2 style="text-align: left;">Location, Hours and More </h2>
+					<p class="green">Open House every Tuesday from 7-9 pm (even holidays). Just drop in for a tour!</p>
+					
+					<p><a href="https://youtu.be/B9w5G6Rn99A" class="external">Watch the really really old Protospace mini tour video</a></p>
+					
+					<p>Q: Can you do _____ for me? A: We are not a business, but other members may take your request on as a commission.</p>
+					<p>Q: Can I just drop in and use ____ tool? A: We do not offer drop-in rates. Our community requires you to be a member to use our tools, with some tools requiring training before use. See <a href="/join-us/index.html">becoming a member.</a></p>
 				</section>
 				<section>
 					<p>1530 27th Avenue NE<br />Bay 108<br />Calgary, Alberta, Canada<br />T2E 7S6</p>
@@ -153,7 +167,7 @@
 				<div><a href="https://github.com/Protospace" class="external">GitHub</a></div>
 				<div><a href="https://www.facebook.com/CalgaryProtospace/" class="external">Facebook</a></div>
 			</div>
-			<p>© PROTOSPACE 2026 · <a href="https://github.com/Protospace/main-website" class="external">Source Code</a></p>
+			<p>© PROTOSPACE 2027 · <a href="https://github.com/Protospace/main-website" class="external">Source Code</a></p>
 		</div>
 	</footer>
 </body>
